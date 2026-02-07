@@ -118,7 +118,7 @@ public class VeterinarianDAO {
         }
     }
 
-    // Search by salary range (BETWEEN, inclusive) :contentReference[oaicite:22]{index=22}
+    // Search by salary range (BETWEEN, inclusive)
     public List<Veterinarian> searchBySalaryRange(double minSalary, double maxSalary) {
         List<Veterinarian> list = new ArrayList<>();
         String sql = "SELECT * FROM veterinarians WHERE salary BETWEEN ? AND ? ORDER BY salary DESC";
@@ -141,7 +141,7 @@ public class VeterinarianDAO {
         return list;
     }
 
-    // Search by min salary (>=) :contentReference[oaicite:23]{index=23}
+    // Search by min salary
     public List<Veterinarian> searchByMinSalary(double minSalary) {
         List<Veterinarian> list = new ArrayList<>();
         String sql = "SELECT * FROM veterinarians WHERE salary >= ? ORDER BY salary DESC";

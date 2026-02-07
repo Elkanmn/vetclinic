@@ -120,7 +120,7 @@ public class PetDAO {
         }
     }
 
-    // Search by name: ILIKE + %wildcards% :contentReference[oaicite:19]{index=19}
+    // Search by name
     public List<Pet> searchPetsByName(String namePart) {
         List<Pet> list = new ArrayList<>();
         String sql = "SELECT * FROM pets WHERE name ILIKE ? ORDER BY name";
@@ -142,7 +142,7 @@ public class PetDAO {
         return list;
     }
 
-    // numeric search: age <= ?
+    // numeric search
     public List<Pet> searchPetsByMaxAge(int maxAge) {
         List<Pet> list = new ArrayList<>();
         String sql = "SELECT * FROM pets WHERE age <= ? ORDER BY age";

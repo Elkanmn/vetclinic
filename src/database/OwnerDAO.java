@@ -118,7 +118,7 @@ public class OwnerDAO {
         }
     }
 
-    // Search by name using ILIKE + %wildcards% :contentReference[oaicite:18]{index=18}
+    // Search by name using ILIKE + %wildcards%
     public List<Owner> searchOwnersByName(String namePart) {
         List<Owner> list = new ArrayList<>();
         String sql = "SELECT * FROM owners WHERE full_name ILIKE ? ORDER BY full_name";
